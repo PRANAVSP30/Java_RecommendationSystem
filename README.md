@@ -44,6 +44,14 @@ Recommendation Type: User-based collaborative filtering
 
   Suggests items the target user hasn’t rated
 
+### Tech Stack
+- Java (Core Java)
+- Collaborative Filtering logic
+- Cosine Similarity for user recommendations
+- Data structures: HashMap, Lists
+- Tools: VS Code, Java JDK 25, Git & GitHub
+
+
 ### Output 
 
 <img width="598" height="423" alt="image" src="https://github.com/user-attachments/assets/876b4a83-1af6-46af-b5f1-6405dbd79ee5" />
