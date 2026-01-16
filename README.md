@@ -32,17 +32,17 @@ Recommendation Type: User-based collaborative filtering
 
 ### How It Works
 
-  1. User gives ratings
+    1. User gives ratings
 
-  Stored in a HashMap of HashMaps.
+    Stored in a HashMap of HashMaps.
 
-  2️. Cosine similarity
+    2️. Cosine similarity
 
-  Measures closeness between two users.
+    Measures closeness between two users.
 
-  3. Generate recommendations
+    3. Generate recommendations
 
-  Suggests items the target user hasn’t rated
+    Suggests items the target user hasn’t rated
 
 ### Tech Stack
 - Java (Core Java)
